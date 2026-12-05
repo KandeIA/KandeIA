@@ -1,16 +1,21 @@
-## Hi there 👋
+<a href="https://kandeia.github.io/oumar.kande/"><img src="https://kandeia.github.io/oumar.kande/Image.jpg" alt="Oumar Kandé" width="130" align="right"></a>
 
-<!--
-**KandeIA/KandeIA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 Oumar Kandé
+**Chargé des données | Suivi-Évaluation | Data Analyst**
 
-Here are some ideas to get you started:
+Data Analyst chez **Ipsos Sénégal** depuis 2 ans : collecte, contrôle qualité et analyse de données pour des clients nationaux et internationaux, reporting automatisé et tableaux de bord.
+Consultant data freelance pour le suivi vaccinal du centre de santé de Kandia (Vélingara).
+Objectif : contribuer au **suivi-évaluation des programmes de santé publique** en Casamance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **[Voir mon portfolio](https://kandeia.github.io/oumar.kande/)** · 📄 [CV (PDF)](https://kandeia.github.io/oumar.kande/CV_Oumar_Kande.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/oumar-kandé-0a7879287) · 📧 o.kande1976@gmail.com
+
+<br clear="right">
+
+#### Réalisations
+- Reporting automatisé de 3 études trimestrielles Orange Mali : Python vers PowerPoint, tableaux de bord Power BI, traitement assisté par l'IA
+- Codification automatique des réponses ouvertes par l'IA et nuages de mots
+- Outils de suivi de la production du centre d'appels (Python, Power BI)
+- Numérisation du suivi vaccinal sur KoboToolbox (centre de santé de Kandia)
+
+#### Outils
+KoboToolbox · IBM Dimensions · Excel avancé · SPSS · R · Python · Power BI · Tableau · Looker Studio · MySQL · PostgreSQL
